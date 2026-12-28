@@ -1,0 +1,174 @@
+VELOCITY X - THIRD-PARTY LICENCE AND ATTRIBUTION NOTES
+
+IMPORTANT SCOPE NOTE
+This inventory is based on the credits shown in the game's Settings screen
+and the upstream project notices. The standalone export does not include
+asset filenames, revision identifiers, a dependency manifest/SBOM, or a
+licence for the original Velocity X game code/art. The bundled-software list
+may therefore be incomplete. Use this file for attribution and limits on
+reuse, not as a licence for downstream redistribution.
+
+RELEASE AUTHORIZATION
+The publisher has confirmed authorization to make this build public. This
+confirms permission for this release only; it does not provide a general
+reuse licence for the game or settle the exact terms of every embedded asset.
+
+BUNDLED SOFTWARE
+
+Three.js r180
+Copyright 2010-2025 three.js authors
+Licence: MIT
+https://github.com/mrdoob/three.js/tree/r180
+Full MIT text:
+
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+React and React DOM
+Copyright (c) Meta Platforms, Inc. and affiliates.
+Licence: MIT. The export bundles React/React DOM but does not state their
+versions.
+https://github.com/facebook/react
+
+MIT License
+
+Copyright (c) Meta Platforms, Inc. and affiliates.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+ASSET CREDITS FROM THE GAME
+
+CarConcept
+Credited in-game to Eric Chadwick / Darmstadt Graphics Group. The upstream
+asset is in Khronos Group's glTF Sample Assets and is licensed CC BY 4.0:
+https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+Licence: https://creativecommons.org/licenses/by/4.0/
+Attribution note: Khronos logos/trademarks are excluded from the model's
+CC BY licence. The export does not say whether it modified the model; state
+any changes when redistributing if applicable.
+
+Spider / Ferrari model
+The game credits "spider by vicent091036 (three.js examples)". The Three.js
+car example identifies a Ferrari 458 Italia by vicent091036 and links to this
+Sketchfab model:
+https://threejs.org/examples/#webgl_materials_car
+https://sketchfab.com/models/57bf6cc56931426e87494f554df1dab6
+The Sketchfab page is currently disabled, so this export and the reachable
+page do not establish the model's original licence. Confirm its licence and
+redistribution permission with the rights holder before public distribution.
+
+Rear-engined coupes
+The game's Settings credits these to the "Poimandres examples repository"
+but does not name the repository path or the specific model files.
+Related project: https://github.com/pmndrs/racing-game
+That project's source code is MIT-licensed; its README says its assets are
+CC0. The export does not establish that the specific coupe files came from
+that repository or which terms apply to them. Verify the exact files/source.
+
+Traffic coupe
+The game's Settings credits this to "Poimandres racing-game (MIT)".
+Project and licence: https://github.com/pmndrs/racing-game
+https://github.com/pmndrs/racing-game/blob/main/LICENSE.md
+The project README says its assets are CC0; the export does not identify the
+traffic model file or confirm whether the credit refers to project code or
+the model itself. Verify the exact asset terms.
+
+MIT notice for pmndrs/racing-game:
+
+The MIT License
+
+Copyright 2021 pmdrs, contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+Textures and skies
+Credited to Poly Haven; Poly Haven assets are CC0:
+https://polyhaven.com/license
+The export does not identify the individual texture/HDRI asset names.
+
+Foliage textures
+Credited to ez-tree (MIT), by Daniel Greenheck:
+https://github.com/dgreenheck/ez-tree
+Licence: https://github.com/dgreenheck/ez-tree/blob/main/LICENSE
+
+MIT notice for ez-tree:
+
+MIT License
+
+Copyright (c) 2024 Daniel Greenheck
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+UNRESOLVED / ORIGINAL WORK
+The exported HTML is identified as coming from:
+https://01a2ab56-17a0-739a-9acb-57748d0aca33.arena.site/
+No overall copyright/licence for the original Velocity X gameplay code and
+art is supplied in the export. Obtain permission/licence information from
+the game's author before publishing or redistributing it.
