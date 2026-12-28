@@ -170,5 +170,6 @@ UNRESOLVED / ORIGINAL WORK
 The exported HTML is identified as coming from:
 https://01a2ab56-17a0-739a-9acb-57748d0aca33.arena.site/
 No overall copyright/licence for the original Velocity X gameplay code and
-art is supplied in the export. Obtain permission/licence information from
-the game's author before publishing or redistributing it.
+art is supplied in the export. The publisher has confirmed authorization
+for this public release; this does not establish a general reuse licence or
+grant rights beyond this release.

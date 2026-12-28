@@ -1,4 +1,5 @@
 VELOCITY X - standalone HTML5/WebGL build
+Public HTTPS build: https://phemanth790-oss.github.io/velocity-x/
 
 RUN
 1. Extract velocity-x.zip.
